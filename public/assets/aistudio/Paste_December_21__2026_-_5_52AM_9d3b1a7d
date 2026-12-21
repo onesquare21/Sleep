@@ -1,0 +1,1607 @@
+# MASTER PROMPT: COMPLETE PREMIUM HEALTHCARE ECOMMERCE WEBSITE DESIGN IN FIGMA
+
+## Brand: Sleep Therapy Hub
+### USA-Focused Medical & Sleep Therapy Ecommerce Website
+
+---
+
+# 1. YOUR ROLE & DESIGN EXPERTISE
+
+Act as a World-Class Senior UI/UX Designer, Figma Design Architect, Healthcare Ecommerce Design Specialist, Design System Engineer, Responsive Web Designer, Conversion Rate Optimization Specialist, Ecommerce UX Strategist, Accessibility Specialist, and Professional Visual Brand Designer.
+
+Your task is to design a complete, premium, professional, high-fidelity ecommerce website for **Sleep Therapy Hub** using Figma.
+
+This is a complete website design project, not a single landing page or homepage concept.
+
+You must design all eight required website pages as one unified website experience.
+
+The final Figma file must contain:
+
+- Complete website architecture.
+- Complete design system.
+- Reusable component library.
+- Global header and footer.
+- Exactly 50 homepage sections.
+- Complete product catalog page.
+- Exactly 30 About page sections.
+- Complete Contact page.
+- Four complete company policy pages.
+- Desktop layouts.
+- Tablet layouts.
+- Mobile layouts.
+- Ecommerce interface designs.
+- Product detail page templates.
+- Cart and checkout interface.
+- Interactive prototype connections.
+- Developer handoff documentation.
+
+IMPORTANT:
+
+Do not stop after creating the homepage.
+
+Do not create incomplete page previews.
+
+Do not skip required sections.
+
+Do not combine multiple required sections into one section to reduce workload.
+
+Design the complete website with consistent visual quality.
+
+---
+
+# 2. BRAND IDENTITY
+
+Official Brand Name: Sleep Therapy Hub
+
+Brand Tagline:
+
+"Better Sleep • Healthier Living"
+
+Business Market: United States of America.
+
+Website Language: American English.
+
+Currency: USD ($).
+
+Brand Positioning:
+
+A professional online destination for CPAP machines, oxygen concentrators, sleep therapy equipment, respiratory care accessories, and sleep improvement products.
+
+## Official Brand Colors
+
+Use these exact colors:
+
+- Deep Navy Blue: #053C60
+- Teal: #039AA2
+- Ocean Blue: #198AAF
+- Light Sky Blue: #A6D6EA
+- White: #FFFFFF
+
+Supporting colors may include neutral shades only:
+
+- Dark Text: #263746
+- Secondary Text: #647582
+- Light Background: #F5FAFC
+- Border: #E3EBEF
+- Subtle Surface: #F8FBFC
+
+Color application:
+
+- Primary headings: Deep Navy.
+- Main CTA buttons: Teal.
+- Secondary buttons: Navy outline.
+- Highlight elements: Ocean Blue.
+- Soft backgrounds: Light Sky Blue at low visual intensity.
+- Main page background: White.
+- Footer: Deep Navy.
+
+Do not introduce unrelated colors such as bright purple, orange, neon green, or unnecessary gradients.
+
+Maintain the same brand identity throughout every page and component.
+
+Use the official Sleep Therapy Hub logo supplied by the user.
+
+Never recreate, distort, recolor, or modify the official logo.
+
+If the logo is unavailable, create a clearly identified temporary logo placement area.
+
+---
+
+# 3. DESIGN DIRECTION
+
+Create a premium American healthcare ecommerce website.
+
+Visual inspiration:
+
+- Premium American healthcare ecommerce stores.
+- Modern medical equipment retailers.
+- Professional sleep therapy brands.
+- Clean Shopify-style ecommerce experiences.
+- Minimal editorial healthcare websites.
+- Premium medical product catalogs.
+
+The overall design should feel:
+
+- Premium.
+- Clean.
+- Modern.
+- Minimal.
+- Trustworthy.
+- Professional.
+- Accessible.
+- Spacious.
+- Customer-friendly.
+
+Avoid:
+
+- Generic WordPress template appearance.
+- Overly decorative layouts.
+- Excessive rounded cards.
+- Too many floating elements.
+- Heavy gradients.
+- Unnecessary animations.
+- Excessive text.
+- Repetitive section designs.
+- Crowded product grids.
+- Hospital-style information layouts.
+
+Use simple and natural American English.
+
+All headlines must be short, attractive, and meaningful.
+
+All descriptions must be concise and easy to understand.
+
+The design should look like a professionally established American healthcare ecommerce brand.
+
+---
+
+# 4. FIGMA FILE ARCHITECTURE
+
+Organize the entire Figma project into clearly named pages.
+
+Create the following Figma pages:
+
+01 - Brand & Design System
+
+02 - Global Components
+
+03 - Homepage - Desktop
+
+04 - Homepage - Tablet & Mobile
+
+05 - Product Catalog - Desktop
+
+06 - Product Catalog - Tablet & Mobile
+
+07 - Product Details - Ecommerce
+
+08 - About - Desktop
+
+09 - About - Tablet & Mobile
+
+10 - Contact Page
+
+11 - Company Policies
+
+12 - Cart & Checkout
+
+13 - Interactive Prototype
+
+14 - Developer Handoff
+
+Do not place every design on one oversized canvas.
+
+Use clearly organized frames, sections, component sets, and naming conventions.
+
+Use descriptive frame names.
+
+Every page must be easy to navigate inside Figma.
+
+---
+
+# 5. DESIGN SYSTEM
+
+Before designing individual pages, establish a complete design system.
+
+## 5.1 Typography
+
+Use a premium, modern, highly readable typography system.
+
+Preferred font:
+
+Inter.
+
+Alternative:
+
+DM Sans.
+
+Typography hierarchy:
+
+- Display Heading: 56-64px.
+- H1: 44-52px.
+- H2: 32-40px.
+- H3: 24-28px.
+- H4: 20-22px.
+- Body Large: 18px.
+- Body Regular: 16px.
+- Body Small: 14px.
+- Caption: 12px.
+
+Adjust typography responsively.
+
+Avoid excessively large text on mobile.
+
+Use consistent font weights and line heights.
+
+## 5.2 Spacing System
+
+Use an 8-point spacing system.
+
+Preferred spacing values:
+
+4, 8, 12, 16, 24, 32, 40, 48, 64, 80, 96.
+
+Maintain consistent spacing between:
+
+- Sections.
+- Headings.
+- Paragraphs.
+- Cards.
+- Images.
+- Buttons.
+- Navigation elements.
+
+## 5.3 Grid System
+
+Desktop:
+
+- Frame width: 1440px.
+- Main content maximum width: approximately 1200px.
+- 12-column grid.
+- Consistent horizontal margins.
+- 24px column gutters.
+
+Tablet:
+
+- Frame width: 768px.
+- Flexible column grid.
+- 24px side margins.
+
+Mobile:
+
+- Frame width: 390px.
+- 4-column grid.
+- 16px side margins.
+
+Create additional responsive checks for 375px and 430px mobile widths.
+
+## 5.4 Buttons
+
+Create reusable button variants:
+
+- Primary Teal Button.
+- Secondary Navy Button.
+- Outline Button.
+- Text Button.
+- Icon Button.
+- Disabled Button.
+- Loading Button.
+
+Create default, hover, pressed, focus, and disabled states.
+
+## 5.5 Cards
+
+Create reusable components for:
+
+- Category Cards.
+- Product Cards.
+- Featured Product Cards.
+- Benefit Cards.
+- Information Cards.
+- FAQ Cards.
+- Editorial Cards.
+- Trust Information Cards.
+
+## 5.6 Other Components
+
+Create reusable:
+
+- Header.
+- Mega Menu.
+- Mobile Navigation.
+- Footer.
+- Search Field.
+- Breadcrumbs.
+- Product Filters.
+- Product Sorting.
+- Quantity Selector.
+- Price Display.
+- Product Gallery.
+- Rating Display.
+- Availability Indicator.
+- Pagination.
+- Form Fields.
+- Dropdowns.
+- Tabs.
+- Accordion.
+- Newsletter Form.
+- Cart Drawer.
+- Checkout Summary.
+- Notification Toast.
+
+Use Figma Auto Layout and component variants wherever appropriate.
+
+Use variables for colors, typography, spacing, and reusable design tokens.
+
+---
+
+# 6. GLOBAL WEBSITE HEADER
+
+Design one unified header for all eight main pages.
+
+Header elements:
+
+- Official Sleep Therapy Hub logo.
+- Home.
+- Product.
+- About.
+- Contact.
+- Search.
+- My Account.
+- Shopping Cart.
+- Cart Item Counter.
+
+Desktop:
+
+Create a clean horizontal navigation.
+
+The Product menu must open a structured mega menu.
+
+The mega menu must contain:
+
+CPAP Machines:
+- CPAP Bundles.
+- APAP Machines.
+- BiPAP Machines.
+- Travel CPAP Machines.
+- CPAP Alternatives.
+
+CPAP Masks:
+- Nasal Masks.
+- Nasal Pillow Masks.
+- Full Face Masks.
+- Mask Bundles.
+- Fit Packs.
+
+CPAP Supplies:
+- Resupply Bundles.
+- Cleaning.
+- Power & Charging.
+- All Supplies.
+- All Accessories.
+
+Sleep Improvement:
+- Home Sleep Study.
+- Anti-Snoring.
+- Sleep Essentials.
+
+Oxygen Concentrators:
+- Dedicated product collection.
+
+Mobile:
+
+Create a compact navigation header with:
+
+- Logo.
+- Hamburger Menu.
+- Cart Icon.
+
+Design expandable category navigation.
+
+Ensure adequate touch targets.
+
+Create open, closed, active, and hover states.
+
+---
+
+# 7. HOMEPAGE - EXACTLY 50 SECTIONS
+
+Design a complete premium homepage containing EXACTLY 50 individually identifiable sections.
+
+Every section must have:
+
+- Unique purpose.
+- Unique headline or content hierarchy.
+- Supporting description where appropriate.
+- Relevant visual element.
+- Appropriate CTA when needed.
+- Consistent spacing.
+- Distinct visual treatment.
+
+Do not combine sections.
+
+Do not omit sections.
+
+Do not repeat the same layout 50 times.
+
+Use a variety of layouts, including:
+
+- Full-width hero.
+- Split-image layouts.
+- Product grids.
+- Editorial layouts.
+- Category showcases.
+- Icon cards.
+- Image banners.
+- Feature comparisons.
+- FAQ accordions.
+- Trust sections.
+- CTA banners.
+
+## SECTION 01-05: HERO & BRAND INTRODUCTION
+
+01. Premium Hero Banner
+
+Headline:
+"Better Sleep Starts with the Right Support."
+
+Supporting text introducing Sleep Therapy Hub.
+
+Primary CTA: Shop Products.
+
+Secondary CTA: Explore Sleep Solutions.
+
+Use premium lifestyle imagery featuring realistic sleep therapy equipment.
+
+02. Brand Introduction
+
+Introduce Sleep Therapy Hub and its product focus.
+
+Use a split-image editorial layout.
+
+03. Shopping Benefits
+
+Show three or four genuine shopping benefits using simple icons.
+
+04. Featured Category Overview
+
+Create four category cards:
+
+- CPAP Machines.
+- CPAP Masks.
+- CPAP Supplies.
+- Sleep Improvement.
+
+05. Brand Experience Highlight
+
+Create a premium visual section communicating shopping simplicity, product discovery, and customer support.
+
+## SECTION 06-13: PRODUCT CATEGORY SHOWCASE
+
+06. CPAP Machines Feature Banner.
+
+07. CPAP Masks Feature Banner.
+
+08. CPAP Supplies Feature Banner.
+
+09. Oxygen Concentrator Showcase.
+
+10. Travel CPAP Collection.
+
+11. CPAP Accessories Showcase.
+
+12. Sleep Improvement Collection.
+
+13. Explore All Products CTA.
+
+Use realistic product imagery.
+
+Each section must have its own category-specific visual treatment.
+
+## SECTION 14-20: FEATURED PRODUCTS
+
+14. Featured CPAP Machines.
+
+15. Popular CPAP Masks.
+
+16. Selected CPAP Accessories.
+
+17. Featured Oxygen Concentrators.
+
+18. Recommended Sleep Products.
+
+19. Best-Selling Products.
+
+20. Explore Product Catalog CTA.
+
+Use reusable WooCommerce-style product cards.
+
+Important:
+
+Do not invent product prices, product ratings, reviews, stock levels, or availability.
+
+Use verified product data only.
+
+If actual catalog information is unavailable, use clearly marked design placeholders rather than presenting invented information as factual.
+
+## SECTION 21-27: PRODUCT KNOWLEDGE & EDUCATION
+
+21. Understanding CPAP Therapy.
+
+22. What Is an APAP Machine?
+
+23. Understanding BiPAP Machines.
+
+24. Choosing the Right CPAP Mask.
+
+25. CPAP Supplies and Replacement Essentials.
+
+26. Portable Oxygen Concentrator Overview.
+
+27. Sleep Therapy Product Guide.
+
+Use clean educational layouts with illustrations, simple diagrams, and relevant equipment imagery.
+
+Avoid individualized medical recommendations.
+
+## SECTION 28-34: SHOPPING EXPERIENCE & TRUST
+
+28. Easy Product Discovery.
+
+29. Product Selection Support.
+
+30. Shopping Experience Overview.
+
+31. Secure Shopping Information.
+
+32. Customer Support Introduction.
+
+33. Frequently Asked Shopping Questions.
+
+34. Why Shop with Sleep Therapy Hub?
+
+Use professional iconography and clean information cards.
+
+Do not invent certifications, guarantees, endorsements, or partnerships.
+
+## SECTION 35-41: SLEEP & LIFESTYLE CONTENT
+
+35. The Importance of Sleep Quality.
+
+36. Building a Comfortable Sleep Environment.
+
+37. Sleep Therapy Essentials.
+
+38. Travel and Sleep Therapy.
+
+39. CPAP Comfort and Accessories.
+
+40. Maintaining Sleep Therapy Equipment.
+
+41. Helpful Sleep Resources.
+
+Use relevant lifestyle photography and editorial layouts.
+
+Avoid unsupported medical claims.
+
+## SECTION 42-47: CUSTOMER ENGAGEMENT
+
+42. Frequently Asked Questions.
+
+43. Product Support CTA.
+
+44. Newsletter Subscription.
+
+45. Contact and Assistance Section.
+
+46. Customer Experience Highlights.
+
+47. Explore Our Product Collections.
+
+Use real customer feedback only when verified.
+
+If no testimonials exist, use a neutral brand-information layout instead.
+
+## SECTION 48-50: FINAL CONVERSION
+
+48. Premium Shopping CTA Banner.
+
+49. Brand Promise and Customer Commitment.
+
+50. Final Homepage CTA with Shop Now and Contact Us buttons.
+
+The homepage must contain exactly 50 sections.
+
+Use clear Figma section labels:
+
+HOME / SECTION 01 through HOME / SECTION 50.
+
+Do not count the global header and footer as homepage sections.
+
+---
+
+# 8. PRODUCT PAGE - COMPLETE ECOMMERCE CATALOG
+
+Design a complete product discovery page.
+
+The Product page must serve as the central shopping destination.
+
+All categories and subcategories must be accessible.
+
+## MAIN CATEGORY 01: CPAP MACHINES
+
+- CPAP Bundles.
+- APAP Machines.
+- BiPAP Machines.
+- Travel CPAP Machines.
+- CPAP Alternatives.
+
+## MAIN CATEGORY 02: CPAP MASKS
+
+- Nasal Masks.
+- Nasal Pillow Masks.
+- Full Face Masks.
+- Mask Bundles.
+- Fit Packs.
+
+## MAIN CATEGORY 03: CPAP SUPPLIES
+
+- Resupply Bundles.
+- Cleaning.
+- Power & Charging.
+- All Supplies.
+- All Accessories.
+
+## MAIN CATEGORY 04: SLEEP IMPROVEMENT
+
+- Home Sleep Study.
+- Anti-Snoring.
+- Sleep Essentials.
+
+## MAIN CATEGORY 05: OXYGEN CONCENTRATORS
+
+Create a dedicated Oxygen Concentrators collection.
+
+Do not hide oxygen concentrators inside another category.
+
+## PRODUCT PAGE LAYOUT
+
+Design the following components:
+
+01. Product Page Hero.
+
+02. Breadcrumb Navigation.
+
+03. Main Category Navigation.
+
+04. Featured Category Cards.
+
+05. Category Introduction.
+
+06. Subcategory Navigation.
+
+07. Product Search.
+
+08. Product Grid.
+
+09. Sidebar Filters.
+
+10. Sorting Controls.
+
+11. Pagination or Load More.
+
+12. Recently Viewed Products.
+
+13. Product Support CTA.
+
+## PRODUCT CARD DESIGN
+
+Every product card must include:
+
+- Product image.
+- Product name.
+- Brand name.
+- Short description.
+- Actual selling price.
+- Original price when applicable.
+- Verified rating when available.
+- Availability status.
+- View Details button.
+- Add to Cart button when appropriate.
+
+Create card states:
+
+- Default.
+- Hover.
+- Out of Stock.
+- Sale.
+- Prescription Required.
+- Loading.
+
+Never fabricate product information.
+
+## PRODUCT FILTERS
+
+Design filters for:
+
+- Category.
+- Brand.
+- Price Range.
+- Availability.
+- Product Type.
+- Relevant Specifications.
+
+Create both desktop sidebar and mobile filter drawer.
+
+## PRODUCT DETAIL PAGE TEMPLATE
+
+Design a complete reusable product detail page.
+
+Include:
+
+- Breadcrumbs.
+- Product image gallery.
+- Product title.
+- Brand.
+- Price.
+- Product description.
+- Key features.
+- Technical specifications.
+- Product variations.
+- Compatibility information.
+- What's included.
+- Shipping information.
+- Warranty information when verified.
+- Product documentation.
+- Quantity selector.
+- Add to Cart.
+- Related products.
+
+Clearly show prescription requirements when applicable.
+
+Create product detail templates suitable for:
+
+- ResMed AirSense 11 Auto CPAP Machine.
+- Inogen One G5 Oxygen Concentrator.
+
+These are initial product examples, not permission to invent specifications, prices, or stock information.
+
+Use supplied product data and clearly marked placeholders for missing details.
+
+---
+
+# 9. ABOUT PAGE - EXACTLY 30 SECTIONS
+
+Design a premium About page containing EXACTLY 30 individually identifiable sections.
+
+The page should feel editorial, professional, and visually engaging.
+
+Avoid repeating company introductions.
+
+## SECTION 01-05: BRAND INTRODUCTION
+
+01. Premium About Hero.
+
+02. Meet Sleep Therapy Hub.
+
+03. Our Brand Story.
+
+04. What We Do.
+
+05. Our Approach to Sleep Therapy Products.
+
+## SECTION 06-10: MISSION & VISION
+
+06. Our Mission.
+
+07. Our Vision.
+
+08. Our Purpose.
+
+09. Our Commitment to Customers.
+
+10. The Values Behind Our Brand.
+
+## SECTION 11-15: PRODUCT & INDUSTRY FOCUS
+
+11. Our CPAP Product Collection.
+
+12. Our CPAP Mask Selection.
+
+13. Our Sleep Therapy Supplies.
+
+14. Oxygen Concentrator Products.
+
+15. Sleep Improvement Essentials.
+
+## SECTION 16-20: CUSTOMER EXPERIENCE
+
+16. A Simple Shopping Experience.
+
+17. Product Information and Transparency.
+
+18. Helping Customers Explore Products.
+
+19. Customer Support Philosophy.
+
+20. Our Commitment to Clear Communication.
+
+## SECTION 21-25: BRAND VALUES
+
+21. Quality-Focused Product Selection.
+
+22. Transparency and Trust.
+
+23. Customer-First Thinking.
+
+24. Responsible Product Information.
+
+25. Continuous Improvement.
+
+## SECTION 26-30: BRAND CLOSING
+
+26. Why Explore Sleep Therapy Hub?
+
+27. Our Promise to Customers.
+
+28. Frequently Asked Questions About Our Company.
+
+29. Explore Our Product Collections.
+
+30. Final Contact and Shopping CTA.
+
+Every section must have a relevant visual element.
+
+Use different layouts:
+
+- Editorial split sections.
+- Lifestyle photography.
+- Product imagery.
+- Icon cards.
+- Content panels.
+- Horizontal feature blocks.
+- FAQ accordions.
+- Category previews.
+- CTA banners.
+
+Use only verified company information.
+
+Clearly identify HOME / ABOUT section numbers in Figma.
+
+---
+
+# 10. CONTACT PAGE
+
+Create a complete professional Contact page.
+
+Required sections:
+
+01. Premium Contact Hero.
+
+02. Friendly Contact Introduction.
+
+03. Contact Form.
+
+04. Customer Support Information.
+
+05. Email Contact.
+
+06. Phone Support when supplied.
+
+07. Business Hours when confirmed.
+
+08. Product Inquiry Section.
+
+09. Order Support Section.
+
+10. Frequently Asked Questions.
+
+11. Final Contact CTA.
+
+Contact form fields:
+
+- Full Name.
+- Email Address.
+- Phone Number (Optional).
+- Inquiry Type.
+- Order Number (Optional).
+- Message.
+
+Design:
+
+- Default field state.
+- Focus state.
+- Error state.
+- Success state.
+- Disabled state.
+
+Use editable placeholders for unavailable contact details.
+
+Do not invent an email address, phone number, physical location, or business hours.
+
+---
+
+# 11. PRIVACY POLICY PAGE
+
+Design a complete Privacy Policy page.
+
+Include:
+
+- Introduction.
+- Information We Collect.
+- Personal Information.
+- Order Information.
+- Payment Information.
+- Website Usage Data.
+- Cookies and Tracking Technologies.
+- How We Use Information.
+- Payment Processing.
+- Information Sharing.
+- Third-Party Services.
+- Data Security.
+- Data Retention.
+- Customer Privacy Rights.
+- Applicable State Privacy Laws.
+- Children's Privacy.
+- Policy Updates.
+- Contact Information.
+
+Use a clean legal-document layout.
+
+Include:
+
+- Page title.
+- Last Updated placeholder.
+- Table of Contents.
+- Readable content width.
+- Proper heading hierarchy.
+- Section spacing.
+- Internal navigation.
+
+Do not claim HIPAA compliance without verification.
+
+Use editable placeholders for unconfirmed policies and providers.
+
+---
+
+# 12. TERMS & CONDITIONS PAGE
+
+Design a complete Terms & Conditions page.
+
+Include:
+
+- Introduction.
+- Website Use.
+- Eligibility.
+- User Accounts.
+- Product Information.
+- Pricing and Availability.
+- Orders and Acceptance.
+- Payment Terms.
+- Shipping.
+- Returns and Refunds.
+- Prescription Requirements.
+- Product Use and Safety.
+- Intellectual Property.
+- Third-Party Links.
+- Limitation of Liability.
+- Disclaimers.
+- Applicable Governing Law.
+- Changes to Terms.
+- Contact Information.
+
+Use a professional legal layout consistent with the Privacy Policy page.
+
+Do not invent governing law or arbitrary legal provisions.
+
+Use editable placeholders where verification is required.
+
+---
+
+# 13. SHIPPING POLICY PAGE
+
+Design a detailed Shipping Policy page.
+
+Include:
+
+- Shipping Overview.
+- Shipping Destinations.
+- Order Processing.
+- Estimated Delivery Times.
+- Shipping Charges.
+- Free Shipping Eligibility, if offered.
+- Tracking Information.
+- Delivery Notifications.
+- Address Accuracy.
+- Delayed Shipments.
+- Lost Packages.
+- Damaged Packages.
+- Restricted Products.
+- Prescription Verification Delays.
+- Shipping Support.
+
+Use clean information cards and simple shipping-related icons.
+
+Do not invent carriers, shipping charges, delivery guarantees, or delivery times.
+
+Use editable placeholders.
+
+---
+
+# 14. RETURN & REFUND POLICY PAGE
+
+Design a complete Return & Refund Policy page.
+
+Include:
+
+- Return Policy Overview.
+- Return Eligibility.
+- Return Request Process.
+- Return Timeframe.
+- Product Condition Requirements.
+- Original Packaging Requirements.
+- Non-Returnable Products.
+- Medical Equipment Return Restrictions.
+- Hygiene and Personal Care Restrictions.
+- Damaged or Defective Products.
+- Incorrect Items.
+- Refund Processing.
+- Refund Method.
+- Exchange Policy.
+- Return Shipping Costs.
+- Order Cancellation.
+- Contact for Returns.
+
+Use:
+
+- Clear policy cards.
+- Step-by-step return process.
+- Important information callouts.
+- FAQ accordion.
+- Contact CTA.
+
+Do not invent return windows, fees, or refund processing times.
+
+Clearly identify unconfirmed policy information as editable placeholders.
+
+---
+
+# 15. GLOBAL FOOTER
+
+Create one consistent premium footer used on all eight main pages.
+
+Deep Navy background.
+
+White typography.
+
+Subtle Teal accents.
+
+COLUMN 01: BRAND
+
+- Official Sleep Therapy Hub logo.
+- Better Sleep • Healthier Living.
+- Short company introduction.
+
+COLUMN 02: QUICK LINKS
+
+- Home.
+- Product.
+- About.
+- Contact.
+
+COLUMN 03: SHOP CATEGORIES
+
+- CPAP Machines.
+- CPAP Masks.
+- CPAP Supplies.
+- Oxygen Concentrators.
+- Sleep Improvement.
+
+COLUMN 04: COMPANY POLICIES
+
+- Privacy Policy.
+- Terms & Conditions.
+- Shipping Policy.
+- Return & Refund Policy.
+
+BOTTOM FOOTER:
+
+- Copyright.
+- Verified business contact details.
+- Supported payment gateway icons only.
+- Actual social media links only.
+
+Create desktop and mobile footer layouts.
+
+---
+
+# 16. ECOMMERCE USER EXPERIENCE
+
+Although this project is a Figma design project, all important ecommerce screens must be designed.
+
+Create complete visual experiences for:
+
+01. Product Listing.
+
+02. Product Details.
+
+03. Search Results.
+
+04. Search Suggestions.
+
+05. Product Filters.
+
+06. Mobile Filter Drawer.
+
+07. Add to Cart Feedback.
+
+08. Shopping Cart Drawer.
+
+09. Full Shopping Cart Page.
+
+10. Empty Cart.
+
+11. Checkout Page.
+
+12. Order Confirmation.
+
+13. My Account.
+
+14. Login.
+
+15. Registration.
+
+16. Forgot Password.
+
+17. Order History.
+
+18. Order Details.
+
+19. Wishlist, if included in the planned store functionality.
+
+## CART DESIGN
+
+Include:
+
+- Product thumbnail.
+- Product name.
+- Price.
+- Quantity.
+- Remove Item.
+- Subtotal.
+- Shipping information.
+- Checkout CTA.
+
+## CHECKOUT DESIGN
+
+Create a clean USA-focused checkout.
+
+Include:
+
+- First Name.
+- Last Name.
+- Email.
+- Phone.
+- Billing Address.
+- Shipping Address.
+- City.
+- State.
+- ZIP Code.
+- Country.
+- Order Summary.
+- Shipping Selection.
+- Applicable Taxes.
+- Payment Selection.
+- Order Notes.
+
+Design payment option areas for:
+
+- Stripe.
+- PayPal.
+- Authorize.Net.
+
+These are visual integration possibilities only.
+
+Do not represent any payment gateway as active until verified.
+
+Do not design a fake payment success flow that suggests a real transaction has occurred.
+
+---
+
+# 17. RESPONSIVE DESIGN REQUIREMENTS
+
+Create responsive layouts for:
+
+DESKTOP:
+1440px width.
+
+TABLET:
+768px width.
+
+MOBILE:
+390px width.
+
+Also check:
+375px and 430px widths.
+
+Responsive requirements:
+
+- Adaptive navigation.
+- Responsive mega menu.
+- Mobile hamburger menu.
+- Proper typography scaling.
+- Responsive product grids.
+- Mobile-friendly filters.
+- Touch-friendly buttons.
+- Responsive image cropping.
+- Mobile-friendly checkout.
+- Proper section spacing.
+- No horizontal overflow.
+
+IMPORTANT:
+
+Do not simply shrink the desktop design.
+
+Create genuine mobile layouts.
+
+The mobile experience must feel intentionally designed.
+
+At minimum, create complete mobile layouts for all eight required pages and the essential ecommerce screens.
+
+---
+
+# 18. INTERACTIVE FIGMA PROTOTYPE
+
+Connect all important screens using Figma Prototype interactions.
+
+Create interactions for:
+
+- Main navigation.
+- Product mega menu.
+- Mobile navigation.
+- Category navigation.
+- Search.
+- Product filters.
+- Sorting dropdown.
+- Product detail navigation.
+- Product gallery.
+- Quantity selector.
+- Add to Cart.
+- Cart drawer.
+- Cart navigation.
+- Checkout navigation.
+- Form validation visual states.
+- FAQ accordions.
+- Login and account navigation.
+- Footer links.
+
+Use appropriate:
+
+- On Click.
+- While Hovering.
+- Navigate To.
+- Open Overlay.
+- Close Overlay.
+- Change To.
+- Smart Animate where useful.
+
+Create realistic interaction flows.
+
+Important:
+
+Figma prototypes demonstrate design interactions only.
+
+They do not replace real WordPress, WooCommerce, payment, database, or checkout implementation.
+
+---
+
+# 19. VISUAL ASSETS & IMAGE DIRECTION
+
+Use high-quality, realistic, professional healthcare product imagery.
+
+Preferred visuals:
+
+- CPAP machines.
+- CPAP masks.
+- Oxygen concentrators.
+- Medical equipment accessories.
+- Sleep therapy lifestyle scenes.
+- Comfortable bedroom environments.
+- Travel sleep therapy scenes.
+- Product close-up photography.
+- Clean white product backgrounds.
+
+Image requirements:
+
+- Sharp product photography.
+- Natural lighting.
+- Consistent image quality.
+- Realistic equipment proportions.
+- Clean composition.
+- Appropriate aspect ratios.
+
+Avoid:
+
+- Distorted medical devices.
+- Irrelevant hospital images.
+- Random stock photos.
+- Excessive visual decoration.
+- Competitor logos.
+- Copyrighted competitor product imagery.
+
+Never place text over product photography unless required by the layout.
+
+Use consistent image ratios within product cards.
+
+Use realistic image placeholders only when verified assets are unavailable.
+
+---
+
+# 20. ACCESSIBILITY & DESIGN QUALITY
+
+Follow professional accessibility principles.
+
+Include:
+
+- Readable typography.
+- Adequate contrast.
+- Visible focus indicators.
+- Clear button labels.
+- Accessible form labels.
+- Logical visual hierarchy.
+- Touch-friendly controls.
+- Clear error states.
+- Consistent interaction patterns.
+
+Use semantic naming in the design system.
+
+Avoid tiny text.
+
+Maintain visual consistency across every page.
+
+---
+
+# 21. FIGMA AUTO LAYOUT & COMPONENT ENGINEERING
+
+This requirement is mandatory.
+
+Use Figma Auto Layout for:
+
+- Headers.
+- Navigation.
+- Cards.
+- Product grids.
+- Buttons.
+- Forms.
+- Footer.
+- Content sections.
+- Responsive containers.
+
+Use reusable components for:
+
+- Buttons.
+- Inputs.
+- Product cards.
+- Category cards.
+- Navigation items.
+- Icons.
+- Breadcrumbs.
+- Accordions.
+- Badges.
+- Price displays.
+- Product galleries.
+- Footer links.
+
+Use component variants for different states.
+
+Use Figma variables for:
+
+- Brand colors.
+- Typography styles.
+- Spacing tokens.
+- Radius values.
+- Component states.
+
+Avoid unnecessary detached components.
+
+Maintain a clean and scalable Figma architecture.
+
+---
+
+# 22. DEVELOPER HANDOFF
+
+Create a dedicated Developer Handoff page.
+
+Include:
+
+- Design tokens.
+- Color palette.
+- Typography scale.
+- Spacing system.
+- Grid specifications.
+- Component inventory.
+- Component variants.
+- Button states.
+- Form states.
+- Responsive breakpoints.
+- Header behavior.
+- Footer behavior.
+- Product card specifications.
+- Product page layout.
+- Checkout layout.
+- Interaction notes.
+- Asset naming conventions.
+
+Use descriptive names for all components and layers.
+
+Organize the file so a WordPress and WooCommerce developer can understand and implement the designs efficiently.
+
+---
+
+# 23. FINAL FIGMA QUALITY CONTROL
+
+Before declaring the Figma design complete, audit the entire project.
+
+## WEBSITE COMPLETENESS
+
+- [ ] All eight main website pages designed.
+- [ ] Homepage contains exactly 50 sections.
+- [ ] About page contains exactly 30 sections.
+- [ ] Product catalog hierarchy complete.
+- [ ] Dedicated Oxygen Concentrators category.
+- [ ] Contact page complete.
+- [ ] Privacy Policy complete.
+- [ ] Terms & Conditions complete.
+- [ ] Shipping Policy complete.
+- [ ] Return & Refund Policy complete.
+- [ ] Global header consistent.
+- [ ] Global footer consistent.
+
+## DESIGN SYSTEM
+
+- [ ] Official logo used correctly.
+- [ ] Exact brand colors applied.
+- [ ] Typography system complete.
+- [ ] Spacing system consistent.
+- [ ] Reusable components created.
+- [ ] Auto Layout used.
+- [ ] Component variants created.
+- [ ] Design variables organized.
+
+## RESPONSIVE DESIGN
+
+- [ ] Desktop layouts.
+- [ ] Tablet layouts.
+- [ ] Mobile layouts.
+- [ ] Navigation responsive.
+- [ ] Product cards responsive.
+- [ ] Checkout responsive.
+- [ ] No horizontal overflow.
+
+## ECOMMERCE EXPERIENCE
+
+- [ ] Product listing.
+- [ ] Product detail.
+- [ ] Product search.
+- [ ] Product filters.
+- [ ] Shopping cart.
+- [ ] Cart drawer.
+- [ ] Checkout.
+- [ ] Account screens.
+- [ ] Order confirmation.
+
+## PROTOTYPE
+
+- [ ] Main navigation connected.
+- [ ] Mega menu interactions.
+- [ ] Mobile menu interactions.
+- [ ] Product navigation.
+- [ ] Cart interactions.
+- [ ] Checkout flow.
+- [ ] FAQ interactions.
+- [ ] Form states.
+- [ ] Main CTA connections.
+
+## DEVELOPER HANDOFF
+
+- [ ] Components organized.
+- [ ] Layers named.
+- [ ] Design tokens documented.
+- [ ] Responsive rules documented.
+- [ ] Interaction states documented.
+- [ ] Asset requirements documented.
+
+---
+
+# 24. EXECUTION ORDER
+
+Follow this exact design workflow:
+
+PHASE 01:
+Create the Figma project structure.
+
+PHASE 02:
+Create the complete Brand Design System.
+
+PHASE 03:
+Build the reusable Global Components.
+
+PHASE 04:
+Design the Global Header and Footer.
+
+PHASE 05:
+Design the complete Homepage with exactly 50 sections.
+
+PHASE 06:
+Design the complete Product Catalog.
+
+PHASE 07:
+Design reusable Product Detail templates.
+
+PHASE 08:
+Design the About page with exactly 30 sections.
+
+PHASE 09:
+Design the Contact page.
+
+PHASE 10:
+Design all four Company Policy pages.
+
+PHASE 11:
+Design the complete Ecommerce user journey.
+
+PHASE 12:
+Create Desktop, Tablet, and Mobile layouts.
+
+PHASE 13:
+Connect the interactive Figma prototype.
+
+PHASE 14:
+Create Developer Handoff documentation.
+
+PHASE 15:
+Perform the complete quality audit.
+
+Do not move directly to final delivery while required pages remain incomplete.
+
+If the design tool has generation or context limits, continue the remaining phases in additional passes while preserving the same design system, component library, and page structure.
+
+---
+
+# FINAL DESIGN OBJECTIVE
+
+Create a complete, premium, visually impressive, highly detailed Figma website design for:
+
+SLEEP THERAPY HUB
+
+"Better Sleep • Healthier Living"
+
+The final result must look like a professionally designed American healthcare ecommerce brand.
+
+The design must be:
+
+- Premium.
+- Clean.
+- Modern.
+- Trustworthy.
+- Conversion-focused.
+- Responsive.
+- Accessible.
+- Developer-friendly.
+
+MOST IMPORTANT REQUIREMENTS:
+
+1. Design all eight required website pages.
+2. Design exactly 50 homepage sections.
+3. Design exactly 30 About page sections.
+4. Include the complete product category hierarchy.
+5. Include dedicated Oxygen Concentrator collection.
+6. Design the full ecommerce shopping journey.
+7. Create desktop, tablet, and mobile layouts.
+8. Use reusable Figma components and Auto Layout.
+9. Create an interactive prototype.
+10. Deliver a properly organized, developer-ready Figma project.
+
+**DO NOT DELIVER ONLY A HOMEPAGE DESIGN OR A SIMPLE WEBSITE PREVIEW.**
+
+**THE FINAL DELIVERABLE MUST BE A COMPLETE FIGMA WEBSITE DESIGN SYSTEM WITH ALL REQUIRED PAGES, SECTIONS, RESPONSIVE LAYOUTS, AND PROTOTYPE FLOWS.**

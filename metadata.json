@@ -1,0 +1,6 @@
+{
+  "name": "Sleep Therapy Hub",
+  "description": "Better Sleep • Healthier Living. A premium USA-focused healthcare ecommerce storefront and design system for CPAP machines, masks, supplies, oxygen concentrators, and sleep improvement essentials.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,668 @@
+import { IMAGES } from './brand';
+
+export type CategorySlug =
+  | 'cpap-machines'
+  | 'cpap-masks'
+  | 'cpap-supplies'
+  | 'oxygen-concentrators'
+  | 'sleep-improvement';
+
+export interface CategoryDefinition {
+  slug: CategorySlug;
+  name: string;
+  shortName: string;
+  description: string;
+  intro: string;
+  image: string;
+  subcategories: { slug: string; name: string }[];
+}
+
+export const CATEGORIES: CategoryDefinition[] = [
+  {
+    slug: 'cpap-machines',
+    name: 'CPAP Machines',
+    shortName: 'Machines',
+    description: 'Home, auto-adjusting, bi-level, and compact travel positive airway pressure systems.',
+    intro:
+      'Explore bedside APAP, BiPAP, compact travel machines, bundled starter systems, and alternative therapy devices. Prescription verification applies where required by U.S. regulations.',
+    image: IMAGES.cpapMachine,
+    subcategories: [
+      { slug: 'cpap-bundles', name: 'CPAP Bundles' },
+      { slug: 'apap-machines', name: 'APAP Machines' },
+      { slug: 'bipap-machines', name: 'BiPAP Machines' },
+      { slug: 'travel-cpap-machines', name: 'Travel CPAP Machines' },
+      { slug: 'cpap-alternatives', name: 'CPAP Alternatives' },
+    ],
+  },
+  {
+    slug: 'cpap-masks',
+    name: 'CPAP Masks',
+    shortName: 'Masks',
+    description: 'Nasal, nasal pillow, full face masks, fit packs, and value mask bundles.',
+    intro:
+      'Find mask styles designed around comfort preferences, sleep positions, and cushion sizing. Sizing templates and fit packs help simplify selection prior to purchase.',
+    image: IMAGES.cpapMask,
+    subcategories: [
+      { slug: 'nasal-masks', name: 'Nasal Masks' },
+      { slug: 'nasal-pillow-masks', name: 'Nasal Pillow Masks' },
+      { slug: 'full-face-masks', name: 'Full Face Masks' },
+      { slug: 'mask-bundles', name: 'Mask Bundles' },
+      { slug: 'fit-packs', name: 'Fit Packs' },
+    ],
+  },
+  {
+    slug: 'cpap-supplies',
+    name: 'CPAP Supplies',
+    shortName: 'Supplies',
+    description: 'Replacement tubing, filters, cleaning essentials, power options, and resupply kits.',
+    intro:
+      'Maintain clean, consistent therapy with replacement cushions, air filters, tubing, power adapters, battery solutions, and everyday maintenance essentials.',
+    image: IMAGES.cpapSupplies,
+    subcategories: [
+      { slug: 'resupply-bundles', name: 'Resupply Bundles' },
+      { slug: 'cleaning', name: 'Cleaning' },
+      { slug: 'power-and-charging', name: 'Power & Charging' },
+      { slug: 'all-supplies', name: 'All Supplies' },
+      { slug: 'all-accessories', name: 'All Accessories' },
+    ],
+  },
+  {
+    slug: 'oxygen-concentrators',
+    name: 'Oxygen Concentrators',
+    shortName: 'Oxygen',
+    description: 'Dedicated collection of portable and home oxygen concentrator systems.',
+    intro:
+      'Browse portable and stationary oxygen concentrators designed for reliable daily respiratory support. Device availability, flow specifications, and prescription requirements are verified prior to fulfillment.',
+    image: IMAGES.oxygenConcentrator,
+    subcategories: [
+      { slug: 'portable-oxygen', name: 'Portable Concentrators' },
+      { slug: 'home-oxygen', name: 'Home Concentrators' },
+      { slug: 'oxygen-accessories', name: 'Batteries & Accessories' },
+    ],
+  },
+  {
+    slug: 'sleep-improvement',
+    name: 'Sleep Improvement',
+    shortName: 'Sleep Essentials',
+    description: 'Home sleep study coordination, anti-snoring tools, and bedroom comfort essentials.',
+    intro:
+      'Support a calmer nightly routine with home sleep testing options, anti-snoring accessories, ergonomic pillows, and thoughtful bedside essentials.',
+    image: IMAGES.travelSleep,
+    subcategories: [
+      { slug: 'home-sleep-study', name: 'Home Sleep Study' },
+      { slug: 'anti-snoring', name: 'Anti-Snoring' },
+      { slug: 'sleep-essentials', name: 'Sleep Essentials' },
+    ],
+  },
+];
+
+export type ProductCardState =
+  | 'default'
+  | 'out-of-stock'
+  | 'sale-placeholder'
+  | 'rx-required';
+
+export interface ProductSpec {
+  label: string;
+  value: string;
+}
+
+export interface ProductItem {
+  id: string;
+  slug: string;
+  sku: string;
+  name: string;
+  brand: string;
+  category: CategorySlug;
+  subcategory: string;
+  shortDescription: string;
+  fullDescription: string;
+  priceDisplay: string;
+  compareAtDisplay?: string;
+  availabilityLabel: string;
+  ratingDisplay: string;
+  rxRequired: boolean;
+  cardState: ProductCardState;
+  featured: boolean;
+  bestSeller?: boolean;
+  recommended?: boolean;
+  image: string;
+  gallery: string[];
+  variants: string[];
+  compatibility: string;
+  included: string[];
+  features: string[];
+  specs: ProductSpec[];
+  shippingNote: string;
+  warrantyNote: string;
+  documentationNote: string;
+}
+
+export const PRODUCTS: ProductItem[] = [
+  {
+    id: 'prod-airsense-11',
+    slug: 'resmed-airsense-11-auto-cpap-machine',
+    sku: '[SKU-TO-VERIFY-001]',
+    name: 'ResMed AirSense 11 Auto CPAP Machine',
+    brand: 'ResMed',
+    category: 'cpap-machines',
+    subcategory: 'apap-machines',
+    shortDescription: 'Auto-adjusting bedside sleep therapy system with integrated humidification placeholder template.',
+    fullDescription:
+      'Template listing prepared for the ResMed AirSense 11 Auto CPAP Machine. Replace copy, verified manufacturer specifications, confirmed pricing, and active inventory counts prior to store launch.',
+    priceDisplay: '[Price TBD]',
+    availabilityLabel: '[Availability To Be Confirmed]',
+    ratingDisplay: 'No verified reviews yet',
+    rxRequired: true,
+    cardState: 'rx-required',
+    featured: true,
+    bestSeller: true,
+    image: IMAGES.cpapMachine,
+    gallery: [IMAGES.cpapMachine, IMAGES.heroBedroom, IMAGES.cpapSupplies],
+    variants: ['Standard Unit + Humidifier [Verify]', 'Travel Power Bundle [Verify]', 'Starter Kit w/ Tubing [Verify]'],
+    compatibility: 'Confirm compatible heated/standard tubing and mask connectors with final manufacturer datasheet.',
+    included: [
+      'AirSense 11 Device [Confirm exact box contents]',
+      'Integrated Humidifier Chamber [Verify]',
+      'Power Supply Unit [Verify]',
+      'Carry Bag [Verify]',
+      'User Manual & Quick Guide [Verify]',
+    ],
+    features: [
+      'Designed as the primary template layout for flagship APAP machines',
+      'Clear prescription requirement notice positioned above purchase controls',
+      'Dedicated tabs for compatibility, included items, and manufacturer documentation',
+      'Supports variant selection and quantity controls before launch pricing is finalized',
+    ],
+    specs: [
+      { label: 'Therapy Mode', value: '[Verify: AutoSet / CPAP]' },
+      { label: 'Sound Level', value: '[Verify dBA rating]' },
+      { label: 'Dimensions', value: '[Verify L × W × H in.]' },
+      { label: 'Weight', value: '[Verify lbs]' },
+      { label: 'Pressure Range', value: '[Verify cm H2O]' },
+      { label: 'Power Input', value: '[Verify AC / DC specs]' },
+      { label: 'Humidification', value: '[Verify chamber capacity]' },
+      { label: 'Prescription', value: 'Required (U.S. Rx verification)' },
+    ],
+    shippingNote: 'Shipping carrier, delivery estimates, and charges are editable placeholders pending fulfillment confirmation.',
+    warrantyNote: '[Manufacturer warranty duration and claim process to be verified before launch.]',
+    documentationNote: 'Attach official manufacturer PDF user guide, clinical manual link, and warranty card upon catalog verification.',
+  },
+  {
+    id: 'prod-inogen-g5',
+    slug: 'inogen-one-g5-oxygen-concentrator',
+    sku: '[SKU-TO-VERIFY-002]',
+    name: 'Inogen One G5 Portable Oxygen Concentrator',
+    brand: 'Inogen',
+    category: 'oxygen-concentrators',
+    subcategory: 'portable-oxygen',
+    shortDescription: 'Compact portable oxygen concentrator catalog template inside the dedicated Oxygen collection.',
+    fullDescription:
+      'Template listing prepared for the Inogen One G5 Portable Oxygen Concentrator. All technical flow specs, battery run times, pricing, and FAA/carrier compliance documents must be verified against official manufacturer documentation before publication.',
+    priceDisplay: '[Price TBD]',
+    availabilityLabel: '[Availability To Be Confirmed]',
+    ratingDisplay: 'No verified reviews yet',
+    rxRequired: true,
+    cardState: 'rx-required',
+    featured: true,
+    bestSeller: true,
+    image: IMAGES.oxygenConcentrator,
+    gallery: [IMAGES.oxygenConcentrator, IMAGES.travelSleep, IMAGES.cpapSupplies],
+    variants: ['Single Battery Config [Verify]', 'Double Battery Config [Verify]'],
+    compatibility: 'Verify compatible external battery chargers, DC cables, carry bags, and cannula accessories.',
+    included: [
+      'Concentrator Unit [Confirm exact model]',
+      'Battery Pack [Verify single or double]',
+      'AC Power Supply & DC Cable [Verify]',
+      'Protective Carry Case [Verify]',
+      'Quick Start Documentation [Verify]',
+    ],
+    features: [
+      'Showcased inside a dedicated Oxygen Concentrators collection (never buried under CPAP)',
+      'Structured specification table ready for verified flow settings and battery metrics',
+      'Clear U.S. prescription requirement disclosure for respiratory devices',
+      'Clean visual presentation for comparison alongside home oxygen units',
+    ],
+    specs: [
+      { label: 'Delivery Type', value: '[Verify Pulse Dose settings]' },
+      { label: 'Weight', value: '[Verify lbs w/ battery]' },
+      { label: 'Battery Runtime', value: '[Verify hours by setting]' },
+      { label: 'Noise Rating', value: '[Verify dBA]' },
+      { label: 'Recharge Time', value: '[Verify hours]' },
+      { label: 'Travel Compliance', value: '[Verify official FAA documentation]' },
+      { label: 'Prescription', value: 'Required (U.S. Rx verification)' },
+    ],
+    shippingNote: 'Special handling, signature requirements, and delivery windows are editable placeholders pending carrier confirmation.',
+    warrantyNote: '[Manufacturer sieve bed and unit warranty terms to be verified.]',
+    documentationNote: 'Upload official user manual, maintenance guide, and current manufacturer specifications prior to launch.',
+  },
+  {
+    id: 'prod-travel-cpap-01',
+    slug: 'compact-travel-cpap-system-template',
+    sku: '[SKU-TO-VERIFY-003]',
+    name: 'Compact Travel APAP System',
+    brand: '[Brand Placeholder]',
+    category: 'cpap-machines',
+    subcategory: 'travel-cpap-machines',
+    shortDescription: 'Lightweight portable sleep therapy unit template designed for frequent U.S. and international travel.',
+    fullDescription:
+      'Reusable product catalog placeholder for compact travel CPAP/APAP machines. Populate with verified model details, power adapter specs, and waterless humidification information.',
+    priceDisplay: '[Price TBD]',
+    compareAtDisplay: '[Compare At TBD]',
+    availabilityLabel: '[Availability To Be Confirmed]',
+    ratingDisplay: 'No verified reviews yet',
+    rxRequired: true,
+    cardState: 'sale-placeholder',
+    featured: true,
+    recommended: true,
+    image: IMAGES.travelSleep,
+    gallery: [IMAGES.travelSleep, IMAGES.cpapMachine, IMAGES.cpapSupplies],
+    variants: ['Device Only [Verify]', 'Travel Case Bundle [Verify]'],
+    compatibility: 'Verify compatible mask connectors and portable battery packs.',
+    included: ['Compact Therapy Unit [Verify]', 'Travel Tubing [Verify]', 'Power Adapter [Verify]', 'Travel Pouch [Verify]'],
+    features: ['Compact footprint built for carry-on luggage', 'Placeholder sale state styling demonstration', 'Ready for airline compliance PDF upload'],
+    specs: [
+      { label: 'Device Class', value: 'Travel APAP [Verify]' },
+      { label: 'Weight', value: '[Verify oz / lbs]' },
+      { label: 'Humidification', value: '[Verify waterless / optional]' },
+      { label: 'Prescription', value: 'Required (U.S. Rx verification)' },
+    ],
+    shippingNote: 'Shipping rates and delivery estimates are placeholders pending confirmation.',
+    warrantyNote: '[Warranty period to be confirmed.]',
+    documentationNote: 'Add official FAA compliance letter if supplied by manufacturer.',
+  },
+  {
+    id: 'prod-bipap-01',
+    slug: 'bipap-dual-pressure-system-template',
+    sku: '[SKU-TO-VERIFY-004]',
+    name: 'Bi-Level (BiPAP) Therapy System',
+    brand: '[Brand Placeholder]',
+    category: 'cpap-machines',
+    subcategory: 'bipap-machines',
+    shortDescription: 'Placeholder template for dual-pressure inhalation and exhalation sleep therapy devices.',
+    fullDescription:
+      'Catalog template for BiPAP/bi-level positive airway pressure devices. Insert verified manufacturer specifications, pressure range, and clinical compliance details before publishing.',
+    priceDisplay: '[Price TBD]',
+    availabilityLabel: '[Availability To Be Confirmed]',
+    ratingDisplay: 'No verified reviews yet',
+    rxRequired: true,
+    cardState: 'rx-required',
+    featured: false,
+    image: IMAGES.cpapMachine,
+    gallery: [IMAGES.cpapMachine, IMAGES.heroBedroom],
+    variants: ['Standard Config [Verify]', 'Heated Tubing Kit [Verify]'],
+    compatibility: 'Verify mask and tubing compatibility with final OEM guide.',
+    included: ['Bi-Level Device [Verify]', 'Humidifier [Verify]', 'Power Supply [Verify]'],
+    features: ['Clear dual-pressure educational framing', 'Prescription notice integrated cleanly', 'Modular specification layout'],
+    specs: [
+      { label: 'Mode', value: '[Verify S / Auto / ST]' },
+      { label: 'Pressure Range', value: '[Verify IPAP / EPAP cm H2O]' },
+      { label: 'Prescription', value: 'Required (U.S. Rx verification)' },
+    ],
+    shippingNote: 'Confirm standard and expedited shipping options prior to launch.',
+    warrantyNote: '[Warranty details pending verification.]',
+    documentationNote: 'Attach official OEM spec sheet.',
+  },
+  {
+    id: 'prod-cpap-bundle-01',
+    slug: 'complete-starter-cpap-bundle-template',
+    sku: '[SKU-TO-VERIFY-005]',
+    name: 'Complete CPAP Starter Bundle',
+    brand: '[Brand Placeholder]',
+    category: 'cpap-machines',
+    subcategory: 'cpap-bundles',
+    shortDescription: 'Curated machine, mask fit pack, and replacement filter starter bundle placeholder.',
+    fullDescription:
+      'Bundle template combining a primary sleep therapy device with mask and maintenance accessories. Replace bundle items and pricing with verified store SKUs.',
+    priceDisplay: '[Price TBD]',
+    availabilityLabel: '[Out of Stock — State Preview]',
+    ratingDisplay: 'No verified reviews yet',
+    rxRequired: true,
+    cardState: 'out-of-stock',
+    featured: false,
+    recommended: true,
+    image: IMAGES.heroBedroom,
+    gallery: [IMAGES.heroBedroom, IMAGES.cpapMachine, IMAGES.cpapSupplies],
+    variants: ['Small / Medium Mask [Verify]', 'Medium / Large Mask [Verify]'],
+    compatibility: 'All bundle contents verified together prior to shipment.',
+    included: ['CPAP Machine [Verify]', 'Mask Fit Pack [Verify]', 'Tubing & Filter Pack [Verify]'],
+    features: ['Demonstrates clean Out of Stock card state', 'Simplifies first-time equipment shopping', 'Single prescription upload workflow placeholder'],
+    specs: [
+      { label: 'Bundle Type', value: 'Starter Kit [Placeholder]' },
+      { label: 'Prescription', value: 'Required (U.S. Rx verification)' },
+    ],
+    shippingNote: 'Bundle shipping rules to be confirmed.',
+    warrantyNote: '[Per-item OEM warranties apply — verify.]',
+    documentationNote: 'Bundle checklist sheet placeholder.',
+  },
+  {
+    id: 'prod-nasal-mask-01',
+    slug: 'silicone-nasal-cpap-mask-template',
+    sku: '[SKU-TO-VERIFY-006]',
+    name: 'Low-Profile Nasal CPAP Mask',
+    brand: '[Brand Placeholder]',
+    category: 'cpap-masks',
+    subcategory: 'nasal-masks',
+    shortDescription: 'Soft silicone nasal cushion mask with adjustable breathable fabric headgear template.',
+    fullDescription:
+      'Catalog template for nasal CPAP masks. Replace with verified brand name, cushion sizes, sizing template download, and pricing.',
+    priceDisplay: '[Price TBD]',
+    availabilityLabel: '[Availability To Be Confirmed]',
+    ratingDisplay: 'No verified reviews yet',
+    rxRequired: true,
+    cardState: 'rx-required',
+    featured: true,
+    bestSeller: true,
+    image: IMAGES.cpapMask,
+    gallery: [IMAGES.cpapMask, IMAGES.cpapSupplies],
+    variants: ['Small [Verify]', 'Medium [Verify]', 'Large [Verify]', 'Fit Pack [Verify]'],
+    compatibility: 'Compatible with standard 22mm CPAP tubing [confirm exceptions].',
+    included: ['Mask Frame & Cushion [Verify]', 'Adjustable Headgear [Verify]', 'Elbow Connector [Verify]'],
+    features: ['Soft minimal-contact cushion layout', 'Clean size variant selector', 'Sizing guide placeholder ready'],
+    specs: [
+      { label: 'Mask Style', value: 'Nasal Mask' },
+      { label: 'Cushion Material', value: '[Verify silicone / gel]' },
+      { label: 'Tubing Connection', value: '[Verify 22mm / quick-release]' },
+      { label: 'Prescription', value: '[Verify complete mask Rx rules]' },
+    ],
+    shippingNote: 'Hygiene return restrictions apply — see Return & Refund Policy.',
+    warrantyNote: '[Verify 90-day mask warranty or OEM terms.]',
+    documentationNote: 'Upload printable sizing guide PDF.',
+  },
+  {
+    id: 'prod-nasal-pillow-01',
+    slug: 'nasal-pillow-cpap-mask-template',
+    sku: '[SKU-TO-VERIFY-007]',
+    name: 'Minimalist Nasal Pillow Mask',
+    brand: '[Brand Placeholder]',
+    category: 'cpap-masks',
+    subcategory: 'nasal-pillow-masks',
+    shortDescription: 'Lightweight under-the-nose pillow mask option for open sightlines and active sleepers.',
+    fullDescription:
+      'Placeholder product listing for nasal pillow masks. Update with exact manufacturer cushion sizes, headgear notes, and verified pricing.',
+    priceDisplay: '[Price TBD]',
+    availabilityLabel: '[Availability To Be Confirmed]',
+    ratingDisplay: 'No verified reviews yet',
+    rxRequired: true,
+    cardState: 'default',
+    featured: true,
+    recommended: true,
+    image: IMAGES.cpapMask,
+    gallery: [IMAGES.cpapMask, IMAGES.heroBedroom],
+    variants: ['XS / S / M / L [Verify]', 'Complete Fit Pack [Verify]'],
+    compatibility: 'Confirm compatibility with travel CPAP adapters if applicable.',
+    included: ['Pillow Cushion [Verify]', 'Headgear [Verify]', 'Short Tube [Verify]'],
+    features: ['Minimal facial contact design category', 'Open sightline silhouette for reading before bed', 'Easy replacement cushion structure'],
+    specs: [
+      { label: 'Mask Style', value: 'Nasal Pillow' },
+      { label: 'Headgear', value: '[Verify single-strap / split]' },
+      { label: 'Prescription', value: '[Verify Rx rules]' },
+    ],
+    shippingNote: 'Verify hygiene packaging seals before fulfillment.',
+    warrantyNote: '[OEM warranty terms to be confirmed.]',
+    documentationNote: 'Manufacturer fitting guide placeholder.',
+  },
+  {
+    id: 'prod-full-face-mask-01',
+    slug: 'full-face-cpap-mask-template',
+    sku: '[SKU-TO-VERIFY-008]',
+    name: 'Comfort Full Face CPAP Mask',
+    brand: '[Brand Placeholder]',
+    category: 'cpap-masks',
+    subcategory: 'full-face-masks',
+    shortDescription: 'Over-nose and mouth mask style template suited for mouth breathers and higher pressures.',
+    fullDescription:
+      'Template listing for full face CPAP masks. Add verified cushion fit details, magnetic clip safety notices, and final SKU pricing.',
+    priceDisplay: '[Price TBD]',
+    availabilityLabel: '[Availability To Be Confirmed]',
+    ratingDisplay: 'No verified reviews yet',
+    rxRequired: true,
+    cardState: 'rx-required',
+    featured: true,
+    image: IMAGES.cpapMask,
+    gallery: [IMAGES.cpapMask, IMAGES.cpapSupplies],
+    variants: ['Small [Verify]', 'Medium [Verify]', 'Large [Verify]'],
+    compatibility: 'Confirm standard tubing compatibility and magnetic clip contraindication notices.',
+    included: ['Full Face Frame [Verify]', 'Cushion [Verify]', 'Headgear Clips [Verify]'],
+    features: ['Dedicated Full Face subcategory representation', 'Space for safety notices (e.g. magnetic clips)', 'Clear size selection UI'],
+    specs: [
+      { label: 'Mask Style', value: 'Full Face' },
+      { label: 'Ventilation', value: '[Verify diffused / standard]' },
+      { label: 'Prescription', value: '[Verify Rx rules]' },
+    ],
+    shippingNote: 'Review non-returnable hygiene rules on policy page.',
+    warrantyNote: '[Verify OEM warranty.]',
+    documentationNote: 'Add official safety & sizing PDF.',
+  },
+  {
+    id: 'prod-resupply-kit-01',
+    slug: 'cpap-resupply-maintenance-bundle',
+    sku: '[SKU-TO-VERIFY-009]',
+    name: 'Essential Resupply & Filter Bundle',
+    brand: '[Brand Placeholder]',
+    category: 'cpap-supplies',
+    subcategory: 'resupply-bundles',
+    shortDescription: 'Routine replacement pack template featuring disposable air filters, tubing, and care pouch.',
+    fullDescription:
+      'Template listing for recurring CPAP replacement supplies. Populate exact filter micron ratings, tubing length, and replacement quantities.',
+    priceDisplay: '[Price TBD]',
+    availabilityLabel: '[Availability To Be Confirmed]',
+    ratingDisplay: 'No verified reviews yet',
+    rxRequired: false,
+    cardState: 'default',
+    featured: true,
+    bestSeller: true,
+    image: IMAGES.cpapSupplies,
+    gallery: [IMAGES.cpapSupplies, IMAGES.cpapMachine],
+    variants: ['6-Pack Filters + Tube [Verify]', '12-Pack Annual Kit [Verify]'],
+    compatibility: 'Confirm specific device model fit before ordering.',
+    included: ['Disposable Fine Filters [Verify count]', 'Standard 6ft Tubing [Verify]', 'Storage Pouch [Verify]'],
+    features: ['No prescription required for general replacement supplies', 'Organized flat-lay product imagery', 'Supports periodic resupply guidance'],
+    specs: [
+      { label: 'Category', value: 'Resupply Bundle' },
+      { label: 'Filter Type', value: '[Verify disposable / reusable]' },
+      { label: 'Prescription', value: 'Not required [confirm per item]' },
+    ],
+    shippingNote: 'Standard shipping placeholders apply.',
+    warrantyNote: '[Consumable supply terms to be confirmed.]',
+    documentationNote: 'Care & replacement cadence sheet placeholder.',
+  },
+  {
+    id: 'prod-cleaning-kit-01',
+    slug: 'cpap-cleaning-and-care-essentials',
+    sku: '[SKU-TO-VERIFY-010]',
+    name: 'Daily Cleaning & Care Essentials Kit',
+    brand: '[Brand Placeholder]',
+    category: 'cpap-supplies',
+    subcategory: 'cleaning',
+    shortDescription: 'Gentle soap, tubing brush, and wipe care collection placeholder for routine equipment hygiene.',
+    fullDescription:
+      'Template for CPAP cleaning products. Verify manufacturer-approved cleaning recommendations (avoiding ozone/unapproved sanitizers unless verified safe by device OEM).',
+    priceDisplay: '[Price TBD]',
+    availabilityLabel: '[Availability To Be Confirmed]',
+    ratingDisplay: 'No verified reviews yet',
+    rxRequired: false,
+    cardState: 'default',
+    featured: false,
+    recommended: true,
+    image: IMAGES.cpapSupplies,
+    gallery: [IMAGES.cpapSupplies],
+    variants: ['Starter Care Kit [Verify]', 'Refill Wipes Pack [Verify]'],
+    compatibility: 'Check OEM device cleaning guidelines before use.',
+    included: ['Gentle Mask Wash [Verify]', 'Flexible Tubing Brush [Verify]', 'Unscented Wipes [Verify]'],
+    features: ['No harsh chemicals framing', 'Clear maintenance guidance', 'No prescription needed'],
+    specs: [
+      { label: 'Use', value: 'Daily / Weekly Equipment Care' },
+      { label: 'Scent', value: '[Verify fragrance-free]' },
+      { label: 'Prescription', value: 'Not required' },
+    ],
+    shippingNote: 'Verify carrier eligibility for liquid items.',
+    warrantyNote: '[Verify return eligibility.]',
+    documentationNote: 'Add OEM-safe cleaning checklist PDF.',
+  },
+  {
+    id: 'prod-power-kit-01',
+    slug: 'portable-cpap-battery-power-kit',
+    sku: '[SKU-TO-VERIFY-011]',
+    name: 'Travel Battery & DC Power Kit',
+    brand: '[Brand Placeholder]',
+    category: 'cpap-supplies',
+    subcategory: 'power-and-charging',
+    shortDescription: 'Backup power supply and charging cable placeholder for camping, flights, and power outages.',
+    fullDescription:
+      'Template listing for portable CPAP power packs and DC converters. Insert verified watt-hour ratings, adapter compatibility, and airline carry-on limits.',
+    priceDisplay: '[Price TBD]',
+    availabilityLabel: '[Availability To Be Confirmed]',
+    ratingDisplay: 'No verified reviews yet',
+    rxRequired: false,
+    cardState: 'default',
+    featured: true,
+    image: IMAGES.travelSleep,
+    gallery: [IMAGES.travelSleep, IMAGES.cpapSupplies],
+    variants: ['12V DC Converter [Verify]', 'Portable Battery Pack [Verify]'],
+    compatibility: 'Verify exact voltage adapter required for your CPAP model.',
+    included: ['Power Pack [Verify]', 'Charging Cable [Verify]', 'Protective Sleeve [Verify]'],
+    features: ['Designed for travel and backup preparedness', 'Watt-hour specification slot included', 'Lithium-ion shipping disclosure ready'],
+    specs: [
+      { label: 'Capacity', value: '[Verify Wh rating]' },
+      { label: 'Output Voltage', value: '[Verify 12V / 24V DC]' },
+      { label: 'Air Travel', value: '[Verify FAA Wh compliance]' },
+    ],
+    shippingNote: 'Battery ground-shipping regulations may apply.',
+    warrantyNote: '[Verify manufacturer battery warranty.]',
+    documentationNote: 'Airline compliance spec card placeholder.',
+  },
+  {
+    id: 'prod-home-oxygen-01',
+    slug: 'home-stationary-oxygen-concentrator',
+    sku: '[SKU-TO-VERIFY-012]',
+    name: 'Home Stationary Oxygen Concentrator',
+    brand: '[Brand Placeholder]',
+    category: 'oxygen-concentrators',
+    subcategory: 'home-oxygen',
+    shortDescription: 'Quiet stationary home oxygen concentrator template for continuous bedside support.',
+    fullDescription:
+      'Dedicated catalog listing placeholder for stationary home oxygen concentrators. Confirm continuous flow LPM range, sound rating, power draw, and setup documentation.',
+    priceDisplay: '[Price TBD]',
+    availabilityLabel: '[Availability To Be Confirmed]',
+    ratingDisplay: 'No verified reviews yet',
+    rxRequired: true,
+    cardState: 'rx-required',
+    featured: true,
+    image: IMAGES.oxygenConcentrator,
+    gallery: [IMAGES.oxygenConcentrator, IMAGES.heroBedroom],
+    variants: ['5 LPM Continuous [Verify]', '10 LPM Continuous [Verify]'],
+    compatibility: 'Confirm compatible humidifier bottles and oxygen tubing lengths.',
+    included: ['Stationary Unit [Verify]', 'Power Cord [Verify]', 'User Manual [Verify]'],
+    features: ['Prominent placement in Oxygen Concentrators collection', 'Clear flow-rate comparison specs', 'Freight/delivery notice slot ready'],
+    specs: [
+      { label: 'Flow Type', value: '[Verify Continuous LPM]' },
+      { label: 'Power Draw', value: '[Verify Watts]' },
+      { label: 'Sound Level', value: '[Verify dBA]' },
+      { label: 'Prescription', value: 'Required (U.S. Rx verification)' },
+    ],
+    shippingNote: 'Verify freight vs. parcel delivery options for stationary equipment.',
+    warrantyNote: '[OEM warranty terms to be confirmed.]',
+    documentationNote: 'Attach official operating manual.',
+  },
+  {
+    id: 'prod-sleep-study-01',
+    slug: 'home-sleep-study-service-template',
+    sku: '[SKU-TO-VERIFY-013]',
+    name: 'At-Home Sleep Study Kit',
+    brand: '[Partner Provider Placeholder]',
+    category: 'sleep-improvement',
+    subcategory: 'home-sleep-study',
+    shortDescription: 'Convenient home sleep testing coordination template for customers exploring therapy options.',
+    fullDescription:
+      'Placeholder listing representing a coordinated home sleep testing option. Verify independent clinical provider partnerships, physician review workflow, and state eligibility before launching.',
+    priceDisplay: '[Price TBD]',
+    availabilityLabel: '[Availability To Be Confirmed]',
+    ratingDisplay: 'No verified reviews yet',
+    rxRequired: false,
+    cardState: 'default',
+    featured: true,
+    recommended: true,
+    image: IMAGES.heroBedroom,
+    gallery: [IMAGES.heroBedroom, IMAGES.travelSleep],
+    variants: ['Single-Night Kit [Verify]', 'Multi-Night Option [Verify]'],
+    compatibility: 'Smartphone or mail-back workflow — confirm with partner lab.',
+    included: ['Testing Sensor Kit [Verify]', 'Instructions [Verify]', 'Physician Review [Verify partner terms]'],
+    features: ['Clearly separates retail catalog from clinical diagnosis', 'State availability verification slot', 'Simple step-by-step overview'],
+    specs: [
+      { label: 'Testing Location', value: 'At Home' },
+      { label: 'Clinical Review', value: '[Confirm licensed provider]' },
+      { label: 'Turnaround Time', value: '[Verify business days]' },
+    ],
+    shippingNote: 'Prepaid return mailer details to be confirmed.',
+    warrantyNote: '[Service terms to be verified.]',
+    documentationNote: 'Patient setup leaflet placeholder.',
+  },
+  {
+    id: 'prod-sleep-essentials-01',
+    slug: 'ergonomic-cpap-sleep-pillow-template',
+    sku: '[SKU-TO-VERIFY-014]',
+    name: 'Side-Sleeper Comfort Pillow',
+    brand: '[Brand Placeholder]',
+    category: 'sleep-improvement',
+    subcategory: 'sleep-essentials',
+    shortDescription: 'Contoured bedroom comfort pillow template featuring cutout clearance for mask headgear.',
+    fullDescription:
+      'Template listing for non-prescription sleep comfort products designed to complement nightly routines and reduce mask shifting on pillows.',
+    priceDisplay: '[Price TBD]',
+    availabilityLabel: '[Availability To Be Confirmed]',
+    ratingDisplay: 'No verified reviews yet',
+    rxRequired: false,
+    cardState: 'default',
+    featured: false,
+    recommended: true,
+    image: IMAGES.heroBedroom,
+    gallery: [IMAGES.heroBedroom],
+    variants: ['Standard Height [Verify]', 'Low Loft [Verify]'],
+    compatibility: 'Suitable for nasal, pillow, and full face mask styles.',
+    included: ['Contoured Pillow [Verify]', 'Washable Cover [Verify]'],
+    features: ['Non-prescription bedroom comfort essential', 'Removable breathable cover spec slot', 'Calm neutral aesthetic'],
+    specs: [
+      { label: 'Fill Material', value: '[Verify memory foam / fiber]' },
+      { label: 'Cover Care', value: '[Verify machine washable]' },
+      { label: 'Prescription', value: 'Not required' },
+    ],
+    shippingNote: 'Standard parcel shipping placeholder.',
+    warrantyNote: '[Verify comfort / material warranty.]',
+    documentationNote: 'Care tag details placeholder.',
+  },
+  {
+    id: 'prod-anti-snoring-01',
+    slug: 'anti-snoring-comfort-accessory-template',
+    sku: '[SKU-TO-VERIFY-015]',
+    name: 'Positional Anti-Snoring Aid',
+    brand: '[Brand Placeholder]',
+    category: 'sleep-improvement',
+    subcategory: 'anti-snoring',
+    shortDescription: 'Gentle comfort-focused sleep accessory placeholder for exploring anti-snoring essentials.',
+    fullDescription:
+      'Placeholder product template for anti-snoring aids. Avoid unverified medical efficacy claims; add verified manufacturer descriptions and sizing guidelines prior to publishing.',
+    priceDisplay: '[Price TBD]',
+    availabilityLabel: '[Availability To Be Confirmed]',
+    ratingDisplay: 'No verified reviews yet',
+    rxRequired: false,
+    cardState: 'default',
+    featured: false,
+    image: IMAGES.travelSleep,
+    gallery: [IMAGES.travelSleep],
+    variants: ['Standard [Verify]', 'Adjustable [Verify]'],
+    compatibility: 'Not a replacement for prescribed sleep apnea therapy.',
+    included: ['Comfort Aid [Verify]', 'Travel Pouch [Verify]'],
+    features: ['Neutral, responsible copy without medical claims', 'Clear sizing selector slot', 'Non-prescription retail category'],
+    specs: [
+      { label: 'Category', value: 'Anti-Snoring Accessory' },
+      { label: 'Material', value: '[Verify materials]' },
+      { label: 'Prescription', value: 'Not required' },
+    ],
+    shippingNote: 'Check hygiene return rules before launch.',
+    warrantyNote: '[Verify warranty terms.]',
+    documentationNote: 'Manufacturer care insert placeholder.',
+  },
+];
+
+export const BRANDS = ['ResMed', 'Inogen', '[Brand Placeholder]', '[Partner Provider Placeholder]'];
